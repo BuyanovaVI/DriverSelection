@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37216.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Main", "Main\Main.csproj", "{24E8412C-6611-4461-A6BB-4DAF8B5EDF09}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tests", "Tests\Tests.csproj", "{3A9BF737-08D0-48C4-AC3C-F9CA429492C3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Benchmarks", "Benchmarks\Benchmarks.csproj", "{8BF859D5-B8EA-4337-9844-D3C37DC1A66C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{24E8412C-6611-4461-A6BB-4DAF8B5EDF09}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{24E8412C-6611-4461-A6BB-4DAF8B5EDF09}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{24E8412C-6611-4461-A6BB-4DAF8B5EDF09}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{24E8412C-6611-4461-A6BB-4DAF8B5EDF09}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3A9BF737-08D0-48C4-AC3C-F9CA429492C3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3A9BF737-08D0-48C4-AC3C-F9CA429492C3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3A9BF737-08D0-48C4-AC3C-F9CA429492C3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3A9BF737-08D0-48C4-AC3C-F9CA429492C3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8BF859D5-B8EA-4337-9844-D3C37DC1A66C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8BF859D5-B8EA-4337-9844-D3C37DC1A66C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8BF859D5-B8EA-4337-9844-D3C37DC1A66C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8BF859D5-B8EA-4337-9844-D3C37DC1A66C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F6EE41E2-5399-44D4-9220-A8DE36F6B4CA}
+	EndGlobalSection
+EndGlobal
